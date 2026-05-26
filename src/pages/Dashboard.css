@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.dashboard-container {
+    display: flex;
+    height: 100vh; 
+    width: 100%;
+}
+
+.sidebar {
+    width: 260px;
+    background-color: #f7f2ea; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    border-right: 1px solid #e0dcd5;
+    flex-shrink: 0; 
+}
+.logo {
+    width: 120px;
+    margin-bottom: 40px;
+}
+
+.user-profile {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.user-profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.nav-links {
+    width: 100%;
+    flex: 1; 
+}
+.nav-item {
+    padding: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #333;
+}
+.nav-item.active {
+    background-color: #FEAF00; 
+    border-radius: 8px;
+}
+.logout-btn {
+    width: 100%;
+    padding: 12px;
+    background: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    margin-top: auto;
+}
+.main-content {
+    flex: 1;
+    overflow-y: auto; 
+    padding: 40px;
+    background-color: #fff;
+}
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+.sidebar img {
+    max-width: 100%;
+}
+@media (max-width: 992px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        flex-direction: row; 
+        justify-content: space-between;
+        padding: 15px;
+        border-right: none;
+        border-bottom: 1px solid #e0dcd5;
+        flex-shrink: 0;
+    }
+    .logo {
+        width: 80px;
+        margin-bottom: 0;
+    }
+
+    .user-profile {
+        display: none; 
+    }
+    .nav-links {
+        display: flex; 
+        flex-direction: row;
+        gap: 10px;
+        width: auto;
+    }
+
+    .nav-item {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .logout-btn {
+        width: auto;
+        margin-top: 0;
+    }
+    .main-content {
+        padding: 20px;
+    }
+}
